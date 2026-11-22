@@ -1,57 +1,53 @@
-
 LOWER_ALPHABETS = "abcdefghijklmnopqrstuvwxyz"
 UPPER_ALPHABETS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
-def cipherText(text: str) -> str:
-    ciphered_text = ""
 
-    for character in text:
-        if character in LOWER_ALPHABETS:
-            position = LOWER_ALPHABETS.find(character)
-            new_position = (position + 13) % 26
-            ciphered_text += LOWER_ALPHABETS[new_position]
+def askRow() -> str:
+    rows= []
+    print("In the row asking function.")
+    while True:
+        row = input ("Insert row(empty stop): ")
+        if row == '':
+            break
+        rows.append(row)
+    print ("In the row asking function")
+    return '\n'.join(rows)
 
-        elif character in UPPER_ALPHABETS:
-            position = UPPER_ALPHABETS.find(character)
-            new_position = (position + 13) % 26
-            ciphered_text += UPPER_ALPHABETS[new_position]
-
+def row13(Content : str )-> str:
+    NewContent = ""
+    shift = 13
+    for Character in LOWER_ALPHABETS:
+        if Character in LOWER_ALPHABETS:
+            NewContent += shiftCharacter(Character, LOWER_ALPHABETS ,shift)
+        elif Character in UPPER_ALPHABETS:
+            Character = UPPER_ALPHABETS.find(Character)
+            result += UPPER_ALPHABETS[Character + 13] % 26
+            NewContent += shiftCharacter(Character, UPPER_ALPHABETS ,shift)    
         else:
-            ciphered_text += character
+            result += Character
 
-    return ciphered_text
+    return result
 
+def shiftCharacter(Character:str, Alphabets: str , shift : int) ->str :
+    if Character in Alphabets:
+        index = Alphabets.index (Character)
+        shifted_index = (index + shift) % len(Alphabets)
+        return Alphabets[shifted_index]
+    return Character
+def writeFile(Filename, Content) -> None :
+    with open (Filename, 'w', encoding='utf-8') as file:
+        file.write(Content)
+        file.close()
 
-def writefile(destinationfile: str, content: str) -> None:
-    filehandler = open(destinationfile, "w", encoding="UTF-8")
-    filehandler.write(content)
-    filehandler.close()
-
-
-def main():
+def main() -> None :
     print("Program starting.")
-    print()
-    print("Collecting plain text rows for ciphering.")
-
-    content = ""
-    Row = input("Insert row(empty stops): ")
-
-    while Row != "":
-        content += Row + "\n"
-        Row = input("Insert row(empty stops): ")
-
-    ciphered_text = cipherText(content)
-
-    print()
-    print("#### Ciphered text ####")
-    print(ciphered_text)
-    print("#### Ciphered text ####")
-
-    filename = input("Insert filename to save: ")
-
-    writefile(filename, ciphered_text)
-
-    print("Ciphered text saved!")
-    print("Program ending.")
-
+    Rows = askRow()
+    CipherdText = row13(Rows)
+    print(CipherdText)
+    print("##### Chipher text ###")
+    Filename = input("insert filename to save: ")
+    writeFile(Filename, CipherdText)
+    print(Rows)
+    print("Program ending")
+    return None
 
 main()
