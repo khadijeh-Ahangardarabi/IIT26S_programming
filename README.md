@@ -17,3 +17,11 @@ w4_7:https://github.com/khadijeh-Ahangardarabi/Python_programming_W4_7
 w5_6:https://github.com/khadijeh-Ahangardarabi/Python_programming_W5_6
 
 w5_7:https://github.com/khadijeh-Ahangardarabi/Python_programming_W5_7
+
+w6_5:https://github.com/khadijeh-Ahangardarabi/Python_programming_W6_5
+
+w6_6:https://github.com/khadijeh-Ahangardarabi/Python_programming_W6_6
+
+w7_4:https://github.com/khadijeh-Ahangardarabi/Python_programming_W7_4
+
+W7_5:https://github.com/khadijeh-Ahangardarabi/Python_programming_W7_5
