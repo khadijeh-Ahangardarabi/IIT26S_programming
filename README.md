@@ -25,3 +25,7 @@ w6_6:https://github.com/khadijeh-Ahangardarabi/Python_programming_W6_6
 w7_4:https://github.com/khadijeh-Ahangardarabi/Python_programming_W7_4
 
 W7_5:https://github.com/khadijeh-Ahangardarabi/Python_programming_W7_5
+
+W8_5:https://github.com/khadijeh-Ahangardarabi/Python_programming_W8_5
+
+W8_6:https://github.com/khadijeh-Ahangardarabi/Python_programming_W8_6
